@@ -1,15 +1,32 @@
 # Iznanka для Final Fantasy XIV
 
-Iznanka — плагин Dalamud с настройками ротаций, переводом чата и экспортом персонажей через Meddle. Команда `/iznanka` открывает меню, `/iznanka meddle` — панель экспорта.
+Я собрал Iznanka, чтобы работать с ротациями, читать перевод чата и забирать модели персонажей в Blender из одного окна. Здесь выкладываю готовые сборки для Dalamud. Весь код выпущенной версии тоже лежит в [последнем релизе](https://github.com/Gedrain/Iznanka-Releases/releases/latest).
 
-## Установка и обновления
+## Как поставить через Dalamud
 
-1. Скопируй адрес каталога: `https://github.com/Gedrain/Iznanka-Releases/releases/latest/download/repo.json`.
-2. В игре открой `/xlsettings` → **Experimental** → **Custom Plugin Repositories**. Вставь полученную ссылку, добавь каталог и сохрани настройки.
-3. Открой `/xlplugins`, найди **Iznanka** и установи. Для автоматической установки новых версий выбери **Always update this** для Iznanka в настройках **Auto-Updates**. В режиме **Only notify** Dalamud показывает уведомление и ждёт ручного обновления.
+Скопируй адрес моего каталога целиком.
 
-При переходе с dev-сборки выключи Iznanka в `/xlplugins`, сними флажок её DLL в **Dev Plugin Locations**, сохрани настройки и перезапусти игру перед установкой из каталога. Обе версии используют настройки плагина с именем `Iznanka`.
+```text
+https://github.com/Gedrain/Iznanka-Releases/releases/latest/download/repo.json
+```
 
-## Файл доступа
+1. В игре введи `/xlsettings`. Во вкладке **Experimental** найди **Custom Plugin Repositories**, вставь ссылку и сохрани настройки.
+2. Открой `/xlplugins`, найди **Iznanka** и нажми **Install**.
+3. Введи `/iznanka`, чтобы открыть меню. Команда `/iznanka meddle` ведёт прямо к экспорту персонажей. Для него понадобится включённый Meddle.
 
-Получи у владельца `Iznanka.access.json` и ключ для своей роли. Помести файл в каталог конфигурации плагина: `%APPDATA%\XIVLauncher\pluginConfigs\Iznanka` на Windows или `~/.xlcore/pluginConfigs/Iznanka` в XIVLauncher Core. Открой `/iznanka` и введи ключ. При обновлении файл остаётся в каталоге настроек.
+## Как войти
+
+Для полного доступа введи **`1337`**. Подписанный файл `Iznanka.access.json` я передаю отдельно. Положи свой файл в папку настроек Iznanka, открой `/iznanka` и введи пароль для своей роли.
+
+| Где играешь | Куда положить файл |
+| --- | --- |
+| Windows | `%APPDATA%\XIVLauncher\pluginConfigs\Iznanka\` |
+| Linux с XIVLauncher Core | `~/.xlcore/pluginConfigs/Iznanka/` |
+
+При обновлении файл остаётся на месте.
+
+## Обновления
+
+Новые версии я выкладываю в тот же каталог. Если хочешь, чтобы Dalamud устанавливал их автоматически, выбери для Iznanka **Always update this** в настройках **Auto-Updates**. В общем режиме **Only notify** обновление нужно подтвердить вручную.
+
+Если раньше у тебя стояла dev-сборка, сначала выключи её в `/xlplugins`, отключи путь к её DLL в **Dev Plugin Locations**, сохрани настройки и перезапусти игру. После этого ставь Iznanka из каталога. Настройки плагина сохранятся.
