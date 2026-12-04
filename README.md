@@ -16,14 +16,15 @@ https://github.com/Gedrain/Iznanka-Releases/releases/latest/download/repo.json
 
 ## Как войти
 
-Для полного доступа введи **`1337`**. Подписанный файл `Iznanka.access.json` я передаю отдельно. Положи свой файл в папку настроек Iznanka, открой `/iznanka` и введи пароль для своей роли.
+1. Скачай [Iznanka.access.json](https://raw.githubusercontent.com/Gedrain/Iznanka-Releases/main/Iznanka.access.json) и сохрани его с этим именем в папке настроек из таблицы.
+2. Открой `/iznanka` и введи **`iznanka`**. Это пароль для ограниченного доступа.
 
 | Где играешь | Куда положить файл |
 | --- | --- |
 | Windows | `%APPDATA%\XIVLauncher\pluginConfigs\Iznanka\` |
 | Linux с XIVLauncher Core | `~/.xlcore/pluginConfigs/Iznanka/` |
 
-При обновлении файл остаётся на месте.
+Если у тебя уже есть файл полного доступа, используй его с паролем **`1337`**. При обновлении плагина файл остаётся на месте.
 
 ## Обновления
 
