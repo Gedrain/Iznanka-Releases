@@ -14,17 +14,17 @@ https://github.com/Gedrain/Iznanka-Releases/releases/latest/download/repo.json
 2. Открой `/xlplugins`, найди **Iznanka** и нажми **Install**.
 3. Введи `/iznanka`, чтобы открыть меню. Команда `/iznanka meddle` ведёт прямо к экспорту персонажей. Для него понадобится включённый Meddle.
 
-## Как войти
+## Как получить полный доступ
 
 1. Скачай [Iznanka.access.json](https://raw.githubusercontent.com/Gedrain/Iznanka-Releases/main/Iznanka.access.json) и сохрани его с этим именем в папке настроек из таблицы.
-2. Открой `/iznanka` и введи **`iznanka`**. Это пароль для ограниченного доступа.
+2. Открой `/iznanka` и введи пароль **`1337`**.
 
 | Где играешь | Куда положить файл |
 | --- | --- |
 | Windows | `%APPDATA%\XIVLauncher\pluginConfigs\Iznanka\` |
 | Linux с XIVLauncher Core | `~/.xlcore/pluginConfigs/Iznanka/` |
 
-Если у тебя уже есть файл полного доступа, используй его с паролем **`1337`**. При обновлении плагина файл остаётся на месте.
+Если ты уже скачивал файл ограниченного доступа, замени его новым. Если плагин уже открыт, нажми значок замка **«Заблокировать доступ»** и войди снова. При обновлении плагина файл остаётся на месте.
 
 ## Обновления
 
