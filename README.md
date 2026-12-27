@@ -1,4 +1,4 @@
-![Iznanka](.github/cover.svg)
+![Iznanka — чёрная бабочка над шпилями города в окружении кристаллов](.github/cover.webp)
 
 <a name="iznanka-для-final-fantasy-xiv"></a>**Плагин для Final Fantasy XIV** · Dalamud, C# и .NET
 
